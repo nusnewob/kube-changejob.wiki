@@ -535,6 +535,7 @@ kubectl auth can-i --list --as=system:serviceaccount:kube-changejob-system:kube-
 - Check the [API Reference](API-Reference) for detailed specifications
 - Review [Configuration](Configuration) for advanced settings
 - Explore [Examples](Examples) for common use cases
+- Learn the [Release Process](Release-Guide) to create and manage releases
 
 ## Getting Help
 

@@ -1027,6 +1027,7 @@ kubectl auth can-i create changetriggeredjobs
 - Check [Examples](Examples) for more use cases
 - Learn about [Configuration](Configuration) options
 - Read the [Installation Guide](Installation-Guide) for deployment options
+- Learn the [Release Process](Release-Guide) to create and manage releases
 
 ## Getting Help
 

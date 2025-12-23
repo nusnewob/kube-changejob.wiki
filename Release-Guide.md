@@ -24,6 +24,7 @@ Stable releases are production-ready versions that are fully tested and document
 ### Pre-Release
 
 Formats:
+
 - Alpha: `v<version>-alpha.<number>` (e.g., `v1.0.0-alpha.1`)
 - Beta: `v<version>-beta.<number>` (e.g., `v1.0.0-beta.1`)
 - Release Candidate: `v<version>-rc.<number>` (e.g., `v1.0.0-rc.1`)
@@ -112,11 +113,13 @@ helm pull oci://ghcr.io/nusnewob/charts/kube-changejob --version 0.1.0
 Two manifest files are created:
 
 **`crds.yaml`** - CRDs only
+
 ```bash
 kubectl apply -f https://github.com/nusnewob/kube-changejob/releases/download/v0.1.0/crds.yaml
 ```
 
 **`install.yaml`** - Full installation (CRDs + controller + RBAC + webhooks)
+
 ```bash
 kubectl apply -f https://github.com/nusnewob/kube-changejob/releases/download/v0.1.0/install.yaml
 ```
@@ -130,6 +133,7 @@ kubectl apply -f https://github.com/nusnewob/kube-changejob/releases/download/v0
 ### 5. Generate Changelog
 
 Automatically generated from git commits since the last release, including:
+
 - List of changes with commit hashes
 - Installation instructions
 - Container image references
@@ -152,6 +156,7 @@ After creating a release, verify the following:
 Visit: `https://github.com/nusnewob/kube-changejob/releases/tag/v0.1.0`
 
 Check:
+
 - ✅ Changelog is generated correctly
 - ✅ All files are attached (install.yaml, crds.yaml, helm chart, source archives, checksums.txt)
 - ✅ Pre-release flag is correct
@@ -231,21 +236,25 @@ After a successful release:
 For critical bug fixes that can't wait for the next regular release:
 
 1. Create a hotfix branch from the release tag:
+
 ```bash
 git checkout -b hotfix/v0.1.1 v0.1.0
 ```
 
 2. Fix the bug and commit:
+
 ```bash
 git commit -m "fix: critical bug description"
 ```
 
 3. Create the hotfix release:
+
 ```bash
 ./hack/create-release.sh v0.1.1
 ```
 
 4. Merge the hotfix back to main:
+
 ```bash
 git checkout main
 git merge hotfix/v0.1.1
@@ -319,6 +328,7 @@ Use this checklist when creating a release:
 ## Questions?
 
 If you have questions about the release process:
+
 - Open a discussion in GitHub Discussions
 - Contact the maintainers
 - Review previous release workflows
