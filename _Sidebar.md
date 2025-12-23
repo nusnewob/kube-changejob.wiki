@@ -6,6 +6,7 @@
 * [API Reference](API-Reference)
 * [Configuration](Configuration)
 * [Examples](Examples)
+* [Release Guide](Release-Guide)
 
 ---
 

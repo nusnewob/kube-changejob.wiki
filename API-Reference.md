@@ -729,3 +729,4 @@ To use ChangeTriggeredJob, you need the following permissions:
 - [Installation Guide](Installation-Guide) - Installation instructions
 - [Configuration](Configuration) - Controller configuration
 - [Examples](Examples) - Real-world usage examples
+- [Release Guide](release-guide) - Steps to release a new version

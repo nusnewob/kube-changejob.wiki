@@ -86,6 +86,7 @@ kube-changejob is ideal for:
 - [**API Reference**](API-Reference) - CRD specification and API details
 - [**Configuration**](Configuration) - Controller configuration options
 - [**Examples**](Examples) - Real-world usage examples
+- [**Release Guide**](release-guide) - Steps to release a new version
 
 ## How It Works
 
